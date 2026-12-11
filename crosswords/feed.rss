@@ -6,6 +6,10 @@
     <description>Feed of crosswords and crossword variants. Updates sporadically!</description>
     <language>en-us</language>
     <item>
+      <title>🫛 Skycolourgrid</title>
+      <link>https://orez-share.github.io/crosswords/play/#/Skycolourgrid</link>
+    </item>
+    <item>
       <title>🫛 Shakedown</title>
       <link>https://orez-share.github.io/crosswords/play/#/Shakedown</link>
     </item>
